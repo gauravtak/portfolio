@@ -1,18 +1,29 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router";
-import Home from "./pages/Home";
+import { BrowserRouter as Router, Navigate, Route, Routes } from "react-router";
+import Footer from "./components/Footer";
+import Navbar from "./components/Navbar";
+import ScrollProgress from "./components/ScrollProgress";
+import ScrollToTop from "./components/ScrollToTop";
 import About from "./pages/About";
+import Home from "./pages/Home";
 import Projects from "./pages/Projects";
+import SceneBackground from "./scene/SceneBackground";
 
 function App() {
   return (
     <Router>
-      <div className="min-h-screen bg-dark text-lightgray">
+      <ScrollToTop />
+      <SceneBackground />
+      <ScrollProgress />
+      <Navbar />
+      <main>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/projects" element={<Projects />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
-      </div>
+      </main>
+      <Footer />
     </Router>
   );
 }

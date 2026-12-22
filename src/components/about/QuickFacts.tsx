@@ -3,10 +3,12 @@ import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
 const FACTS = [
-  "📍 Based in Jaipur, Rajasthan",
-  "🎓 B.Tech in Computer Science and Engineering",
+  "📍 Based in Jaipur, Rajasthan · Open to relocation",
   "💼 2+ Years Experience",
-  "🌟 Full-Stack Engineer",
+  "🌟 Full Stack Software Engineer",
+  "🎓 B.Tech in Computer Science, Rajasthan Technical University, Kota (2020 – 2024)",
+  "📊 CGPA: 8.66",
+  "📜 Certification: Build AI Agents and Automate Workflows with n8n",
   "☕ Reading and Music Enthusiast",
 ];
 

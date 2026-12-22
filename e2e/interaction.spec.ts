@@ -10,7 +10,10 @@ test("scrolling and hovering reshape the scene", async ({ page }) => {
   await expect(scene).toHaveAttribute("data-shape", "globe");
   await scrollToSection(page, "Featured projects");
   await expect(scene).toHaveAttribute("data-shape", "code");
-  await page.getByRole("heading", { name: "Movooks" }).hover();
+  const card = page.getByRole("article").filter({ hasText: "Movooks" });
+  // Hovering a card that is still sliding in misses it and makes the browser scroll away
+  await expect(card.locator("..")).toHaveCSS("opacity", "1");
+  await card.hover();
   await expect(scene).toHaveAttribute("data-shape", "reel");
   await page.mouse.move(5, 300);
   await expect(scene).toHaveAttribute("data-shape", "code");
@@ -18,7 +21,8 @@ test("scrolling and hovering reshape the scene", async ({ page }) => {
 
 test("each project page section has its own shape", async ({ page }) => {
   await page.goto("/projects");
-  for (const [name, shape] of [["Squeez", "compress"], ["CCWC", "document"], ["Movooks", "reel"]]) {
+  const projects = [["Movooks", "reel"], ["AI Expense Tracker", "phone"], ["Squeez", "compress"], ["CCWC", "document"]];
+  for (const [name, shape] of projects) {
     await scrollToSection(page, name);
     await expect(page.getByTestId("scene")).toHaveAttribute("data-shape", shape);
   }

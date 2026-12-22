@@ -12,15 +12,16 @@ const Bio = () => (
     />
     <Reveal className="panel mt-8 space-y-4 p-6 leading-relaxed text-white/80">
       <p>
-        I began my journey in software development with an Undergraduate in Computer Science. Over the past few
-        years, I’ve gained hands-on experience as a full-stack software engineer, working with startups and
-        enterprise teams at Truss Studios and Wisflux (Awarion). Beyond professional projects, I’ve built developer
-        tools such as Squeez and CCWC. I believe in writing clean, maintainable code, following best practices.
+        I’m a Full Stack Software Engineer with 2+ years of experience building web applications and backend
+        microservices with TypeScript, Node.js, NestJS, Angular and React.
       </p>
       <p>
-        I specialize in modern web technologies, with expertise in TypeScript, Python, Go, and frameworks like
-        React, Angular, Nest.js, and Node.js. My work spans building scalable full-stack applications and
-        optimizing performance.
+        I’ve built real-time bidding services on OpenRTB 2.5 and a pricing and billing engine, and led a
+        Kubernetes cloud migration.
+      </p>
+      <p>
+        I work with agentic AI tools including LLM integration, MCP, Agno, Langfuse, n8n and Claude Code. I’m
+        based in Jaipur and open to relocation.
       </p>
       <p>When I'm not coding, you can find me exploring new technologies, reading books, and making music.</p>
     </Reveal>

@@ -75,23 +75,6 @@ export const phoneParts = (): Part[] => [
   ...rectOutline([0.5, -0.65, 0.3], 0.8, 1),
 ];
 
-const LOOP_SIZE = 2.5;
-
-export const infinityParts = (): Part[] => [
-  {
-    weight: 1,
-    sample: (rng) => {
-      const t = rng() * Math.PI * 2;
-      const scale = LOOP_SIZE / (1 + Math.sin(t) ** 2);
-      return [
-        Math.cos(t) * scale + (rng() - 0.5) * 0.3,
-        Math.sin(t) * Math.cos(t) * scale * 1.5 + (rng() - 0.5) * 0.3,
-        Math.sin(t) * 0.7 + (rng() - 0.5) * 0.3,
-      ];
-    },
-  },
-];
-
 export const envelopeParts = (): Part[] => [
   ...rectOutline([0, 0, 0], 4.6, 3, 0.12),
   ...polyline([[-2.3, 1.5, 0], [0, -0.15, 0.5], [2.3, 1.5, 0]], 0.12),

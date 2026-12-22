@@ -17,8 +17,14 @@ const ExperienceTimeline = () => (
           <Reveal className="panel p-6">
             <p className="text-xs font-bold uppercase tracking-widest text-cyan-200/70">{experience.period}</p>
             <h3 className="mt-2 font-display text-xl font-bold">{experience.title}</h3>
-            <p className="text-sm text-violet-200/80">{experience.company}</p>
-            <p className="mb-4 mt-3 text-sm leading-relaxed text-white/70">{experience.description}</p>
+            <p className="text-sm text-violet-200/80">
+              {experience.company} · {experience.location}
+            </p>
+            <ul className="mb-4 mt-3 list-disc space-y-2 pl-4 text-sm leading-relaxed text-white/70 marker:text-cyan-300/60">
+              {experience.points.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
             <TechTags technologies={experience.technologies} />
           </Reveal>
         </li>

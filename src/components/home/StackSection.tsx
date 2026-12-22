@@ -6,7 +6,7 @@ import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 
 const StackSection = () => (
-  <Section label="Stack" shape="infinity" side="left">
+  <Section label="Stack" shape="blocks" side="left">
     <SectionHeading eyebrow="Stack" title="Tools I work with" description="Pick a tool and watch the dots react." />
     <Reveal className="mt-8">
       <ul className="flex flex-wrap gap-2">

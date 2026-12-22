@@ -12,8 +12,8 @@ const Hero = () => (
       Building <span className="text-gradient">clean and scalable</span> web apps with modern stacks.
     </h1>
     <p className="mt-6 max-w-xl leading-relaxed text-white/70">
-      I’m Gaurav Tak — a full-stack engineer building scalable, production-ready applications with modern
-      frameworks and cloud infrastructure.
+      I’m Gaurav Tak — a full stack software engineer with 2+ years of experience building web applications and
+      backend microservices with TypeScript, Node.js, NestJS, Angular and React.
     </p>
     <div className="mt-8 flex flex-wrap gap-3">
       <Link

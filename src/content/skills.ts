@@ -1,4 +1,4 @@
-import { Code, Database, Globe, Smartphone, Workflow, type LucideIcon } from "lucide-react";
+import { Activity, AppWindow, Bot, Code, Database, Server, type LucideIcon } from "lucide-react";
 import type { ShapeName } from "../scene/shapes";
 
 export type SkillCategory = {
@@ -9,25 +9,48 @@ export type SkillCategory = {
 };
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
-  { category: "Frontend", Icon: Globe, shape: "browser", technologies: ["React", "Angular"] },
-  { category: "Backend", Icon: Code, shape: "server", technologies: ["Node.js", "Nest.js", "Python", "Go"] },
-  { category: "Database", Icon: Database, shape: "database", technologies: ["PostgreSQL", "MongoDB", "Redis", "Kafka"] },
-  { category: "Mobile", Icon: Smartphone, shape: "phone", technologies: ["React Native"] },
-  { category: "DevOps", Icon: Workflow, shape: "infinity", technologies: ["Docker", "AWS", "CI/CD", "Kubernetes"] },
+  {
+    category: "Languages",
+    Icon: Code,
+    shape: "code",
+    technologies: ["TypeScript", "JavaScript", "Go", "Python", "Kotlin", "SQL", "Bash"],
+  },
+  {
+    category: "Frontend",
+    Icon: AppWindow,
+    shape: "browser",
+    technologies: ["Angular", "React Native (Expo)", "React/Next.js", "Tailwind CSS"],
+  },
+  {
+    category: "Backend",
+    Icon: Server,
+    shape: "server",
+    technologies: ["Node.js", "Express.js", "Nest.js", "WebSockets", "Sequelize", "REST APIs", "Microservices", "OAuth 2.0", "JWT"],
+  },
+  {
+    category: "Cloud/DevOps & Databases",
+    Icon: Database,
+    shape: "gear",
+    technologies: ["AWS (S3)", "GCP (GCE)", "Docker", "Kubernetes", "ArgoCD", "GitHub Actions", "CI/CD", "Cloudflare Workers", "PostgreSQL", "TimescaleDB", "MongoDB", "Redis", "PgBouncer", "Database Design & Optimization"],
+  },
+  {
+    category: "AI & Automation",
+    Icon: Bot,
+    shape: "network",
+    technologies: ["Agno", "Langfuse", "Claude Code", "n8n", "LLM Integration", "MCP"],
+  },
+  { category: "Monitoring", Icon: Activity, shape: "chart", technologies: ["Grafana", "Prometheus"] },
 ];
 
-export const STACK: { name: string; shape: ShapeName }[] = [
-  { name: "React", shape: "browser" },
-  { name: "Angular", shape: "browser" },
-  { name: "TypeScript", shape: "code" },
-  { name: "Node.js", shape: "server" },
-  { name: "Express", shape: "server" },
-  { name: "NestJS", shape: "server" },
-  { name: "MongoDB", shape: "database" },
-  { name: "PostgreSQL", shape: "database" },
-  { name: "Docker", shape: "infinity" },
-  { name: "AWS", shape: "infinity" },
-  { name: "Kubernetes", shape: "infinity" },
-  { name: "ArgoCD", shape: "infinity" },
-  { name: "Github Actions", shape: "infinity" },
+const tools = (shape: ShapeName, ...names: string[]) => names.map((name) => ({ name, shape }));
+
+export const STACK = [
+  ...tools("code", "TypeScript", "Go", "Python"),
+  ...tools("browser", "Angular", "React"),
+  ...tools("phone", "React Native"),
+  ...tools("server", "Node.js", "Express", "NestJS"),
+  ...tools("database", "PostgreSQL", "TimescaleDB", "MongoDB", "Redis"),
+  ...tools("gear", "Docker", "Kubernetes", "ArgoCD", "GitHub Actions", "AWS", "GCP"),
+  ...tools("network", "MCP", "n8n"),
+  ...tools("chart", "Grafana", "Prometheus"),
 ];

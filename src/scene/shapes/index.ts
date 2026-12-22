@@ -2,6 +2,7 @@ import { composeShape } from "./compose";
 import * as icons from "./icons";
 import * as projects from "./projects";
 import { createRng } from "./random";
+import * as skills from "./skills";
 import type { Part } from "./types";
 import { cloudParts, globeParts, helixParts } from "./world";
 
@@ -20,7 +21,10 @@ export const SHAPES = {
   server: flat(icons.serverParts),
   database: flat(icons.databaseParts),
   phone: flat(icons.phoneParts),
-  infinity: flat(icons.infinityParts),
+  gear: flat(skills.gearParts),
+  blocks: flat(skills.blocksParts),
+  chart: flat(skills.chartParts),
+  network: flat(skills.networkParts),
   envelope: flat(icons.envelopeParts),
   compress: flat(projects.compressParts),
   document: flat(projects.documentParts),

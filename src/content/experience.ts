@@ -1,26 +1,35 @@
 export type Experience = {
   title: string;
   company: string;
+  location: string;
   period: string;
-  description: string;
+  points: string[];
   technologies: string[];
 };
 
 export const EXPERIENCES: Experience[] = [
   {
     title: "Software Engineer",
-    company: "Wisflux Pvt. Ltd. (Awarion)",
+    company: "Wisflux Tech Labs Pvt. Ltd. (Awarion)",
+    location: "Jaipur, Rajasthan",
     period: "Feb 2025 – Present",
-    description:
-      "Maintaining and enhancing Junction, a digital marketplace platform for programmatic DOOH campaigns. Improved system performance, ensured scalability, and collaborated with cross-functional teams in an agile environment. Actively contributed to code reviews, debugging, and client-facing sprint demos.",
-    technologies: ["TypeScript", "Angular", "Nest.js", "PostgreSQL", "Redis", "Kafka", "Docker", "Kubernetes", "AWS"],
+    points: [
+      "Architected greenfield SSP and DSP microservices on OpenRTB 2.5, powering real-time bidding, proof-of-play, and win-notice tracking for a programmatic DOOH ad platform.",
+      "Built a CPP/CPM pricing and billing engine and campaign-scheduling system across an Angular + Node.js/TypeScript stack on PostgreSQL/TimescaleDB.",
+      "Led a DigitalOcean-to-Hetzner cloud migration on Kubernetes and ArgoCD, and established CI/CD pipelines. Integrated PgBouncer to prevent connection exhaustion.",
+      "Rebuilt the marketing site on Cloudflare Workers, adding GDPR/KVKK consent compliance with measurable SEO and accessibility gains.",
+    ],
+    technologies: ["OpenRTB 2.5", "TypeScript", "Node.js", "Angular", "PostgreSQL", "TimescaleDB", "Kubernetes", "ArgoCD", "PgBouncer", "Cloudflare Workers"],
   },
   {
-    title: "Full-Stack Software Engineer",
+    title: "Full Stack Software Engineer",
     company: "Truss Studios",
+    location: "Noida, UP",
     period: "Jan 2024 – Feb 2025",
-    description:
-      "Developed and maintained responsive web applications in collaboration with UI/UX teams. Implemented OAuth 2.0 authentication with Google and LinkedIn, integrated RESTful APIs, and optimized client-server interactions. Automated CI/CD pipelines with GitHub Actions and deployed scalable services on Google Compute Engine.",
-    technologies: ["React", "Node.js", "MongoDB", "Docker", "GCE"],
+    points: [
+      "Architected and deployed secure authentication systems using OAuth 2.0 (Google/LinkedIn), managing complex session tokens and RBAC.",
+      "Orchestrated automated CI/CD pipelines via GitHub Actions on Google Compute Engine, reducing manual deployment time by 40% and increasing release reliability.",
+    ],
+    technologies: ["OAuth 2.0", "RBAC", "GitHub Actions", "CI/CD", "Google Compute Engine"],
   },
 ];

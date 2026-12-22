@@ -16,7 +16,7 @@ const SkillGrid = () => (
               type="button"
               {...previewHandlers(shape)}
               onClick={() => sceneStore.setPreview(shape)}
-              className="panel h-full w-full p-5 text-left transition hover:-translate-y-1 hover:border-violet-400/50"
+              className="panel flex h-full w-full flex-col items-start p-5 text-left transition hover:-translate-y-1 hover:border-violet-400/50"
             >
               <Icon aria-hidden="true" className="h-6 w-6 text-violet-300" />
               <span className="mt-3 block font-display text-lg font-bold">{category}</span>

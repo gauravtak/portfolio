@@ -12,6 +12,28 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
+    title: "Movooks",
+    github: "https://github.com/gauravtak/movooks-proj",
+    shape: "reel",
+    summary: "Full-stack Media Journal",
+    details: {
+      description:
+        "Built and shipped a full-stack media-tracking app with a React + Vite front end and Node/Express + MongoDB API, secured by JWT access tokens and HTTP-only refresh cookies. Developed a companion Android app in Kotlin + Jetpack Compose using offline-first MVVM and local Room syncing to Cloud Firestore. Automated production deploys to GCP VM with Docker, Kamal, and GitHub Actions CI, and implemented cross-platform data portability (web export / Android import).",
+      technologies: ["React", "Vite", "Node.js", "Express", "MongoDB", "Kotlin", "Jetpack Compose", "Room", "Cloud Firestore", "Docker", "Kamal", "GitHub Actions", "GCP"],
+    },
+  },
+  {
+    title: "AI Expense Tracker",
+    github: "https://github.com/gauravtak/AI-Expense-Tracker",
+    shape: "phone",
+    summary: "Offline-first mobile expense tracker with AI insights",
+    details: {
+      description:
+        "A cross-platform mobile expense tracker with an offline-first design, syncing local SQLite to a Supabase cloud backend. Integrated AI-generated spending insights using Anthropic Claude via Supabase Edge Functions. Implemented budgeting, category analytics, and interactive charts with Zustand state management and NativeWind styling.",
+      technologies: ["React Native", "Expo", "SQLite", "Supabase", "Edge Functions", "Anthropic Claude", "Zustand", "NativeWind"],
+    },
+  },
+  {
     title: "Squeez",
     github: "https://github.com/gauravtak/CodingChallenges/tree/main/squeez",
     shape: "compress",
@@ -30,17 +52,6 @@ export const PROJECTS: Project[] = [
       description:
         "A command-line utility written in Rust that replicates the functionality of the classic Unix wc (word count) tool. It efficiently computes and displays the number of lines, words, bytes, and characters in files or input streams.",
       technologies: ["Rust", "CLI", "Unix Tools", "File Processing"],
-    },
-  },
-  {
-    title: "Movooks",
-    github: "https://github.com/gauravtak/movooks",
-    shape: "reel",
-    summary: "Full-stack Media Journal",
-    details: {
-      description:
-        "Full-stack media-tracking app with React + Vite front end and Node/Express + MongoDB API. Built JWT access tokens and HTTP-only refresh cookies for security. Developed a companion Android app in Kotlin + Jetpack Compose using offline-first MVVM and local Room syncing to Cloud Firestore. Automated production deploys to GCP VM with Docker, Kamal, and GitHub Actions CI, with cross-platform data portability (web export / Android import).",
-      technologies: ["React", "Vite", "Node.js", "Express", "MongoDB", "Kotlin", "Jetpack Compose", "Firebase", "Docker", "GitHub Actions"],
     },
   },
   {

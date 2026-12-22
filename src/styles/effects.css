@@ -1,0 +1,52 @@
+.tilt-card {
+  transform: perspective(900px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+  transition:
+    transform 160ms ease-out,
+    border-color 200ms;
+}
+
+.tilt-card:hover,
+.tilt-card:focus-within {
+  border-color: rgb(167 139 250 / 0.5);
+}
+
+.tilt-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 200ms;
+  background: radial-gradient(320px circle at var(--glow-x, 50%) var(--glow-y, 50%), rgb(139 92 246 / 0.2), transparent 60%);
+}
+
+.tilt-card:hover::before {
+  opacity: 1;
+}
+
+[data-reveal] {
+  transition:
+    opacity 700ms ease,
+    transform 700ms ease;
+}
+
+[data-reveal="hidden"] {
+  opacity: 0;
+  transform: translateY(28px);
+}
+
+html[data-motion="off"] *,
+html[data-motion="off"] *::before {
+  animation: none !important;
+  transition: none !important;
+}
+
+html[data-motion="off"] [data-reveal] {
+  opacity: 1;
+  transform: none;
+}
+
+html[data-webgl="off"] .motion-only,
+html[data-motion="off"] .motion-only {
+  display: none;
+}
